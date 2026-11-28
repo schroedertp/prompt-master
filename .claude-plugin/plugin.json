@@ -1,0 +1,16 @@
+{
+  "name": "prompt-master",
+  "version": "0.1.0",
+  "description": "One-click button that rewrites the rough prompt in your box into a clear, complete one before you send it",
+  "license": "MIT",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "model": {
+      "type": "string",
+      "title": "Rewrite model",
+      "description": "Which Claude model rewrites your prompt (haiku is fastest, opus is most thorough)",
+      "default": "sonnet",
+      "options": ["haiku", "sonnet", "opus"]
+    }
+  }
+}

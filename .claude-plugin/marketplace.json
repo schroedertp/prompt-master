@@ -1,0 +1,6 @@
+{
+  "name": "schroedertp-mods",
+  "description": "Claude Code mods by schroedertp",
+  "owner": { "name": "schroedertp" },
+  "plugins": [{ "name": "prompt-master", "source": "./" }]
+}
